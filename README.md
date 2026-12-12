@@ -1,6 +1,6 @@
-# AI Code Explainer Pro - CodeLens
+#CodeLens
 
-**AI Code Explainer Pro** is a full-stack, portfolio-worthy web application that leverages the power of Google Gemini and Firebase to provide developer-friendly, multi-faceted code diagnostics. Users can paste code snippets or upload files to receive line-by-line explanations, static bug audits, refactoring suggestions, algorithmic complexity estimations, and downloadable PDF reports.
+**CodeLens** is a full-stack, portfolio-worthy web application that leverages the power of Google Gemini and Firebase to provide developer-friendly, multi-faceted code diagnostics. Users can paste code snippets or upload files to receive line-by-line explanations, static bug audits, refactoring suggestions, algorithmic complexity estimations, and downloadable PDF reports.
 
 ---
 
